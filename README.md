@@ -74,4 +74,4 @@ Se você tiver dúvidas, solicitações ou sugestões relacionadas a esta Polít
 
 Desenvolvedor: TreinoFoco
 
-E-mail de suporte: [INSIRA SEU E-MAIL DE SUPORTE AQUI]
+E-mail de suporte: cealderighi@gmail.com
